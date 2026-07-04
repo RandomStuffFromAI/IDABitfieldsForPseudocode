@@ -1,0 +1,14 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "IDABitfieldsForPseudocode",
+    "entryPoint": "IDABitfieldsForPseudocode",
+    "categories": [
+      "decompilation",
+      "ui-ux-and-visualization"
+    ],
+    "idaVersions": ">=9.2",
+    "description": "Displays raw typed-pointer bit tests as named bitfield member accesses in Hex-Rays pseudocode.",
+    "version": "0.1.0"
+  }
+}
